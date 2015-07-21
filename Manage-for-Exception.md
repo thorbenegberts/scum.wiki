@@ -1,0 +1,3 @@
+…
+
+https://de.wikipedia.org/wiki/Management_by_Exception
